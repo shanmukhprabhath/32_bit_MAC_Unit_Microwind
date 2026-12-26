@@ -2,8 +2,8 @@
 
 Design and comparative study of a 32-bit Multiply-Accumulate (MAC) unit across three technology nodes. **Status: work in progress.**
 
-**Author:** M. Shanmukh Prabhath, B.Tech ECE (VLSI), KITSW, Warangal
-**Faculty guide:** [Name]
+**Author:** M. Shanmukh Prabhath, B.Tech ECE (VLSI), KITSW, Warangal  
+**Guidance:** Under faculty supervision
 
 ## Objective
 
@@ -13,26 +13,25 @@ Design a 32-bit MAC unit and compare its power, delay and area at 5 nm, 7 nm and
 
 A MAC unit computes `Accumulator = Accumulator + (A × B)`.
 
-| Block | Implementation |
+The multiplier, adder and accumulator architectures for the 32-bit design are being finalised.
+
+## Current layouts
+
+| File | Cell |
 |---|---|
-| Logic style | [e.g. CMOS] |
-| Multiplier | [architecture] |
-| Adder | [architecture] |
-| Accumulator | [register type and width] |
-
-## Repository structure
-
-```
-layouts/     Microwind .msk files
-waveforms/   Simulation screenshots
-docs/        Notes and reports
-```
+| `notgate.MSK` | NOT gate |
+| `andgate.MSK` | AND gate |
+| `nandgate.MSK` | NAND gate |
+| `norgate.MSK` | NOR gate |
+| `xorgate.MSK` | XOR gate |
+| `ha.MSK` | Half adder |
+| `multiplier2bit.MSK` | 2-bit multiplier |
 
 ## How to run
 
-1. Install Microwind (version [x.x]).
+1. Install Microwind.
 2. Load the rule file for the target technology node.
-3. Open a `.msk` file from `layouts/`.
+3. Open one of the `.MSK` files.
 4. Run DRC, then start the simulation.
 
 ## Results
@@ -43,7 +42,7 @@ docs/        Notes and reports
 | 7 nm | TBD | TBD | TBD | TBD |
 | 10 nm | TBD | TBD | TBD | TBD |
 
-Test conditions: supply voltage [ ], input pattern [ ], load [ ], temperature [ ].
+Test conditions will be listed with the results.
 
 ## Roadmap
 
